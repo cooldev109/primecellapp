@@ -1,0 +1,10 @@
+# Asset Placeholders Needed
+
+This directory should contain:
+
+- icon.png (1024x1024) - App icon
+- splash.png (1284x2778) - Splash screen
+- adaptive-icon.png (1024x1024) - Android adaptive icon
+- favicon.png (48x48) - Web favicon
+
+For MVP, these can be simple placeholder images with the PrimeCell branding.
