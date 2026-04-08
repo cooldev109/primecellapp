@@ -14,6 +14,17 @@
       "distribution": "internal",
       "android": {
         "buildType": "apk"
+      },
+      "ios": {
+        "simulator": false
+      }
+    },
+    "ios-simulator": {
+      "ios": {
+        "simulator": true
+      },
+      "env": {
+        "RCT_NEW_ARCH_ENABLED": "0"
       }
     },
     "production": {
